@@ -1,0 +1,2 @@
+# No external dependency is required for the core application.
+# Python 3.10+ recommended.
